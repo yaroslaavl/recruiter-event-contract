@@ -1,0 +1,9 @@
+{
+  "type": "record",
+  "name": "NotificationEvent",
+  "namespace": "org.yaroslaavl.eventcontract.avro",
+  "fields": [
+    { "name": "eventID", "type": "string" },
+    { "name": "notification", "type": "Notification" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "record",
+  "name": "Notification",
+  "namespace": "org.yaroslaavl.eventcontract.avro",
+  "fields": [
+    { "name": "userId", "type": ["null", "string"], "default": null },
+    { "name": "targetUserId", "type": "string" },
+    { "name": "entityId", "type": ["null", "string"], "default": null },
+    { "name": "entityType", "type": "string" },
+    { "name": "notificationType", "type": "string" },
+    { "name": "content", "type": ["null", "string"], "default": null },
+    { "name": "contentVariables", "type": ["null", { "type": "map", "values": "string" }], "default": null }
+  ]
+}

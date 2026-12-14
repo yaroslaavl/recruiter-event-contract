@@ -1,0 +1,9 @@
+{
+  "type": "record",
+  "name": "ChatCreationEvent",
+  "namespace": "org.yaroslaavl.eventcontract.avro",
+  "fields": [
+    { "name": "eventID", "type": "string" },
+    { "name": "chatCreationRequested", "type": "ChatCreationRequested" }
+  ]
+}

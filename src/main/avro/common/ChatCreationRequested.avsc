@@ -1,0 +1,11 @@
+{
+  "type": "record",
+  "name": "ChatCreationRequested",
+  "namespace": "org.yaroslaavl.eventcontract.avro",
+  "fields": [
+    { "name": "applicationId", "type": "string" },
+    { "name": "candidateId", "type": "string" },
+    { "name": "recruiterId", "type": "string" },
+    { "name": "fullName", "type": "string" }
+  ]
+}
